@@ -1,0 +1,21 @@
+{
+    "name": "fran/proyecto1",
+    "description": "Un proyecto de ejemplo",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Fran\\Proyecto1\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "FranGG"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "ramsey/uuid": "^4.9",
+        "nesbot/carbon": "^3.10.3",
+        "psr/http-message": "^2.0"
+    }
+}
