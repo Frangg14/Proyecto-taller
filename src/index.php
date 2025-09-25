@@ -4,9 +4,9 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cuenta Clon</title>
-    <link rel="stylesheet" href="./css/cuenta.css" /><!-- Aplico css externo -->
-    <link rel="shortcut icon" type="image/jpg" href="img/netflix-flavicon.png" />
+    <title>Administración de Netflix</title>
+    <link rel="stylesheet" href="views/css/cuenta.css" /><!-- Aplico css externo -->
+    <link rel="shortcut icon" type="image/jpg" href="views/img/netflix-flavicon.png" />
     <meta name="keywords" content="html,css,clon netflix" />
     <meta name="description"
           content="Clon del login de usuario de Netflix España hecho con HTML y CSS para la asignatura de Lenguajes de Marcas del IES Fernando Wirtz" />
@@ -26,9 +26,10 @@
 <body>
 <div class="contenido">
     <nav>
-        <img class="logo" src="./img/logo.png" alt="netflixLogo" />
+        <img class="logo" src="views/img/logo.png" alt="netflixLogo" />
     </nav>
     <div class="caja">
+        <h2>Administración de Netflix</h2>
         <h2>Iniciar sesión</h2>
         <div class="form">
             <input
@@ -47,14 +48,6 @@
             <div>
                 <p>¿Necesitas ayuda?</p>
             </div>
-        </div>
-        <div class="subscripcion">
-            <p>¿Todavía sin Netflix? <span>Subscríbete ya.</span></p>
-            <p>Esta página utiliza Google reCAPTCHA para garantizar que no eres un robot.
-                <br/> <br/> La información recopilada por Google reCAPTCHA está sujeta a la <a href="https://policies.google.com/privacy">Política de Privacidad</a>
-                y las <a href="https://policies.google.com/terms">Condiciones de servicio</a> de
-                Google, y se utiliza para proporcionar, mantener y mejorar el servicio de reCAPTCHA, así como para fines generales de
-                seguridad (Google no la utiliza para publicidad personalizada). </p>
         </div>
     </div>
 </div>
