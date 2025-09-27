@@ -5,7 +5,7 @@ services:
     build:
       context: .docker
       dockerfile: Dockerfile
-    container_name: php_apache
+    container_name: php_apache_taller
 
     volumes:
       - ./src:/var/www/html
@@ -18,7 +18,7 @@ services:
     ports:
       - 8080:80
     networks:
-      - proyecto1
+      - proyecto-taller
     links:
       - mariadb
       - mongo
@@ -37,11 +37,11 @@ services:
       - 3306:3306
 
     networks:
-      - proyecto1
+      - proyecto-taller
 
     environment:
       MARIADB_ROOT_PASSWORD: toor
-      MARIADB_DATABASE: proyecto
+      MARIADB_DATABASE: proyecto-taller
       MARIADB_USER: francisco
       MARIADB_PASSWORD: fran
 
@@ -57,17 +57,17 @@ services:
     ports:
       - 27017:27017
     networks:
-      - proyecto1
+      - proyecto-taller
 
   redis:
     image: redis:latest
-    container_name: db-redis
+    container_name: db-redis-taller
     restart: on-failure
     ports:
       - 6379:6379
     volumes:
       - .docker/redis:/data
 networks:
-  proyecto1:
-    name: proyecto1
+  proyecto-taller:
+    name: proyecto-taller
     driver: bridge
